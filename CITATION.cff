@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: "DPO Distributed Training Benchmark: Standard vs. FSDP vs. DeepSpeed ZeRO on Multi-GPU Setups"
+message: "If you use this repository or its experimental framework, please cite it as below."
+type: software
+authors:
+  - family-names: Naderali
+    given-names: Amirhossein
+repository-code: "https://github.com/amirhoseinnaderali-pixel/DPO-Training-Benchmark-Performance-Comparison-of-Distributed-Training-Methods-for-LLMs"
+license: MIT
+version: 0.1.0
+date-released: 2026-10-01
